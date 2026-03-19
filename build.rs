@@ -6,7 +6,7 @@ fn main() {
     let lib_path = if cfg!(target_os = "macos") {
         "/Applications/Xcode.app/Contents/Frameworks"
     } else if cfg!(target_os = "linux") {
-        "/home/linuxbrew/.linuxbrew/Cellar/llvm/19.1.3/lib"
+        "/usr/lib/llvm-18/lib"
     } else {
         panic!("Unsupported OS");
     };
